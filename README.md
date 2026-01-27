@@ -1,18 +1,18 @@
-# Smart Loan Approval System (SVM)
+# 🏦 Smart Loan Approval System (SVM)
 
-A simple **Streamlit web application** that predicts whether a loan should be **Approved or Rejected** using **Support Vector Machines (SVM)**.
+A simple and interactive **Streamlit web application** that predicts whether a loan should be **Approved or Rejected** using **Support Vector Machines (SVM)**.
 
 ---
 
-## 🚀 What this app does
+## 🚀 What this project does
 - Takes applicant details as input
-- Uses **SVM classification** to assess loan eligibility
+- Uses **SVM classification** to evaluate loan eligibility
 - Supports multiple SVM kernels:
   - Linear
   - Polynomial
   - RBF
-- Shows prediction with confidence score
-- Provides a clear business explanation for the decision
+- Displays prediction with a confidence score
+- Explains the decision in simple business terms
 
 ---
 
@@ -28,15 +28,44 @@ A simple **Streamlit web application** that predicts whether a loan should be **
 
 ---
 
-## 🖥️ Web Interface
+## 🖥️ Web Application
 - Built using **Streamlit**
 - Interactive sidebar for user inputs
-- Dynamic model selection
+- Kernel selection for model comparison
 - Real-time prediction output
 
 ---
 
-## ▶️ How to Run
-```bash
-pip install streamlit scikit-learn numpy
+## 📁 Project Structure
+```text
+Loan_Approval_System/
+│
+├── app.py
+├── requirements.txt
+```
+
+
+🛠 Tech Stack
+
+Python
+
+Streamlit
+
+NumPy
+
+Scikit-learn
+
+Support Vector Machine (SVM)
+
+▶️ How to Run
+pip install -r requirements.txt
 streamlit run app.py
+
+🎯 Key Learning
+
+SVM is effective for loan approval problems where decision boundaries are complex and non-linear.
+
+👤 Author
+
+Sathya Sai
+Machine Learning & Data Analytics Learner
