@@ -45,27 +45,20 @@ Loan_Approval_System/
 ```
 
 
-🛠 Tech Stack
-
+##🛠 Tech Stack
 Python
-
 Streamlit
-
 NumPy
-
 Scikit-learn
-
 Support Vector Machine (SVM)
 
-▶️ How to Run
+##▶️ How to Run
 pip install -r requirements.txt
 streamlit run app.py
 
-🎯 Key Learning
-
+##🎯 Key Learning
 SVM is effective for loan approval problems where decision boundaries are complex and non-linear.
 
-👤 Author
-
+##👤 Author
 Sathya Sai
 Machine Learning & Data Analytics Learner
